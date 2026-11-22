@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>6つの字幕の翻訳デモ</title>
+  <style>
+    *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#0a0c10;color:white;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
+    video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover}
+    .label{position:fixed;top:max(18px,env(safe-area-inset-top));left:18px;padding:8px 12px;border-radius:20px;background:#0009;font-size:12px;letter-spacing:.08em}
+    #caption{position:fixed;top:64%;left:4%;width:92%;min-height:88px;display:flex;align-items:center;justify-content:center;padding:16px 12px;border-radius:18px;background:#000b;text-align:center;font-size:clamp(24px,6.2vw,32px);font-weight:650;line-height:1.4;white-space:pre-line}
+    nav{position:fixed;bottom:max(15px,env(safe-area-inset-bottom));left:0;width:100%;display:flex;justify-content:center;gap:8px}
+    button{padding:10px 13px;border:1px solid #ffffff70;border-radius:24px;background:#111c;color:white;font-size:14px;font-weight:650}
+    button[aria-pressed="true"]{background:white;color:#111}
+  </style>
+</head>
+<body>
+  <video id="video" src="../cafe-background-loop.mp4" autoplay muted playsinline loop preload="auto" aria-label="オリジナルのカフェ動画"></video>
+  <div class="label" id="label"></div>
+  <div id="caption" aria-live="off"></div>
+  <nav aria-label="デモ字幕の言語">
+    <button data-lang="en">EN</button><button data-lang="ko">한국어</button><button data-lang="zh-CN">简体</button><button data-lang="zh-TW">繁體</button><button id="replay" aria-label="字幕を最初から再生">↻</button>
+  </nav>
+  <script>
+    const samples={
+      en:{label:'ENGLISH',captions:["Let's take a short break.",'This cafe is very quiet.','The coffee smells wonderful.','The cake is delicious, too.',"Let's sit by the window.",'I want to come here again.']},
+      ko:{label:'한국어',captions:['잠깐 쉬어 갈까요?','이 카페는 정말 조용해요.','커피 향이 정말 좋아요.','케이크도 맛있어요.','창가에 앉아요.','다음에 또 오고 싶어요.']},
+      'zh-CN':{label:'中文 · 简体',captions:['我们休息一下吧。','这家咖啡馆很安静。','咖啡闻起来真香。','蛋糕也很好吃。','我们坐在窗边吧。','下次还想再来。']},
+      'zh-TW':{label:'台灣華語 · 繁體',captions:['我們休息一下吧。','這間咖啡廳很安靜。','咖啡聞起來好香。','蛋糕也很好吃。','我們坐窗邊吧。','下次還想再來。']}
+    };
+    let language='en',startedAt=0;
+    const caption=document.getElementById('caption'),video=document.getElementById('video');
+    function update(){const i=Math.min(5,Math.floor((performance.now()-startedAt)/8000));caption.textContent=samples[language].captions[i];}
+    function start(lang){language=samples[lang]?lang:'en';startedAt=performance.now();document.documentElement.lang=language;document.getElementById('label').textContent='DEMO · '+samples[language].label;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===language)));history.replaceState(null,'','?lang='+language);update();video.play().catch(()=>{});}
+    document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>start(b.dataset.lang)));
+    document.getElementById('replay').addEventListener('click',()=>start(language));
+    start(new URLSearchParams(location.search).get('lang')||'en');setInterval(update,200);
+  </script>
+</body>
+</html>
