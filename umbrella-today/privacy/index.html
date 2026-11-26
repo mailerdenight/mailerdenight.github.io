@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="今日、傘いる？のプライバシーポリシー。位置情報、通知用識別子と設定、外部サービス、通知解除とデータ削除について説明します。">
+  <meta name="theme-color" content="#e7f5ed">
+  <link rel="canonical" href="https://mailerdenight.github.io/umbrella-today/privacy/">
+  <link rel="icon" type="image/png" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="../styles.css?v=20261126">
+  <title>プライバシーポリシー | 今日、傘いる？</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header shell">
+    <a class="brand" href="../"><img src="../assets/app-icon.png" width="46" height="46" alt=""><span>今日、傘いる？</span></a>
+    <nav class="site-nav" aria-label="主なナビゲーション"><a href="../">アプリ紹介</a><a href="../support/">サポート</a><a href="./" aria-current="page">プライバシー</a></nav>
+  </header>
+  <main id="main" class="shell">
+    <header class="page-intro">
+      <p class="eyebrow">Privacy</p>
+      <h1>プライバシーポリシー</h1>
+      <p>「今日、傘いる？」で扱うデータ、その目的、通知を止める方法を説明します。</p>
+      <span class="release-status">App Store公開準備中</span>
+    </header>
+    <div class="document">
+      <p>最終更新日：2026年11月26日</p>
+      <p>このページは、初回App Store公開に向けた現在のアプリ構成について説明しています。</p>
+      <section id="location" aria-labelledby="location-title">
+        <h2 id="location-title">地域と位置情報</h2>
+        <p>選択した地域の天気を取得するため、緯度・経度を配信サーバーへ送信します。現在地を使う場合は、iPhoneの位置情報の許可が必要です。地域を検索して選ぶこともできます。</p>
+        <p>予報表示のためのリクエストでは、送信前に座標を小数点以下4桁へ切り捨てます。毎朝の通知登録では選択地域の座標を送信し、サーバーで保存する前に小数点以下4桁へ切り捨てます。</p>
+        <p>小数点以下4桁で保存する座標は、Appleの分類では<strong>正確な位置情報</strong>に相当します。通知登録では、地域の座標がその端末の通知用識別子や設定と関連付けられます。</p>
+        <p>地域検索や、座標から地域名を調べる処理にはAppleの地図・位置情報サービスを使います。</p>
+      </section>
+      <section id="notifications" aria-labelledby="notifications-title">
+        <h2 id="notifications-title">通知のために送信・保存する情報</h2>
+        <p>毎朝の通知を有効にすると、配信のために次の情報を送信・保存します。</p>
+        <ul>
+          <li>通知先を指定するFCMトークンと、アプリのインストールごとに生成する登録識別子</li>
+          <li>選択地域の座標、タイムゾーン、通知時刻、帰宅時刻</li>
+          <li>表示言語、温度の単位、通知音、傘が必要な日だけの通知や予報変化通知の設定</li>
+          <li>登録の更新・解除を安全に行うための情報と、配信日時などの運用情報</li>
+        </ul>
+        <p>これらは、地域別の予報取得、端末への通知配信、設定の更新・解除、配信サービスの運用や安全対策に使います。</p>
+      </section>
+      <section id="services" aria-labelledby="services-title">
+        <h2 id="services-title">利用する外部サービス</h2>
+        <ul class="provider-list">
+          <li><strong>Cloudflare</strong>予報と通知の配信サーバー、通知登録の保存、アクセス制限などの安全対策に利用します。通信時のIPアドレスなど、通信に必要な情報も配信基盤で処理されます。</li>
+          <li><strong>Apple</strong>地域検索、位置情報の利用、Apple Weatherの予報取得、Appleのプッシュ通知サービスによる通知配信などに利用します。</li>
+          <li><strong>Firebase Cloud Messaging</strong>通知用識別子を使って、通知を送る端末を指定します。天気や服装の通知内容も配信サービスを経由します。</li>
+        </ul>
+        <p>Firebase SDKは通知用識別子に加え、端末・OS・アプリ・SDKなどの技術情報を扱います。機能の提供に加え、SDKの品質維持や利用状況の把握に使われる診断・解析情報が含まれます。</p>
+        <p>各サービスでのデータ処理には、各提供元のポリシーも適用されます。</p>
+        <ul>
+          <li><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflareのプライバシーポリシー</a></li>
+          <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Appleのプライバシーポリシー</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebaseのプライバシーとセキュリティ</a></li>
+        </ul>
+      </section>
+      <section id="local-data" aria-labelledby="local-title">
+        <h2 id="local-title">アプリ内の記録と広告</h2>
+        <p>犬の名前、図鑑の記録、お世話の記録などは端末に保存します。このアプリの通知登録処理では、これらの記録を配信サーバーへ送信しません。</p>
+        <p>初回公開に向けた現在のRelease構成では、広告配信を無効にしています。将来広告配信を有効にする場合は、実際のデータ処理に合わせて必要な案内や本ポリシーを更新します。</p>
+      </section>
+      <section id="deletion" aria-labelledby="deletion-title">
+        <h2 id="deletion-title">通知の解除とデータの削除</h2>
+        <p>アプリ内の「朝の傘チェック」をオフにし、通信できる状態でアプリを開いてください。配信登録の解除が正常に同期されると、サーバー上の通知用の地域・時刻・識別子などの登録情報を削除します。無効な通知トークンを検知した際にも、その登録を削除する処理があります。</p>
+        <p>通知登録の保存期間に、一律の自動削除期限はありません。オフラインで通知をオフにした場合は、通信が戻ってからアプリを開き、解除を同期する必要があります。</p>
+        <div class="note"><p>iPhoneの通知許可をオフにしたり、アプリを削除したりするだけでは、サーバー上の登録が即時削除されたことにはなりません。</p></div>
+        <p>アプリの「すべてリセット」は、設定・犬の名前・図鑑などを初期化し、通知停止と登録解除の同期を行います。購入済みProの権利は維持されます。</p>
+        <p>通知用トークンの無効化もリクエストします。ただし、FirebaseインストールIDの完全削除はアプリ内の操作では提供していません。通知の解除は、Firebase側のすべての関連データの即時削除を保証するものではありません。</p>
+      </section>
+      <section id="questions" aria-labelledby="questions-title">
+        <h2 id="questions-title">ご質問について</h2>
+        <p>使い方やデータの扱いについてのご質問は、<a href="../support/#contact">サポートページのお問い合わせ案内</a>をご確認ください。公開Issueには個人情報や通知用トークンなどを記載しないでください。</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer shell"><nav class="footer-links" aria-label="フッターナビゲーション"><a href="../">アプリ紹介</a><a href="../support/">サポート</a></nav><p>© 2026 Umbrella Today</p></footer>
+</body>
+</html>
