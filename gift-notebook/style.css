@@ -47,6 +47,11 @@ nav a, a.contact {
   align-items: center;
 }
 
+.language-menu { color: var(--rose); }
+.language-menu summary { min-height: 44px; line-height: 44px; cursor: pointer; }
+.language-menu ul { list-style: none; padding: 0 12px; margin: 0 0 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.language-menu [aria-current="page"] { font-weight: 700; }
+
 a { color: var(--rose); text-underline-offset: .2em; }
 a:focus-visible { outline: 2px solid var(--rose); outline-offset: 4px; }
 article { background: var(--card); border: 1px solid var(--line); border-radius: 24px; margin-bottom: 36px; padding: clamp(20px, 5vw, 38px); }
