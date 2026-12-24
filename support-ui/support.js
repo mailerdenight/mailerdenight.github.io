@@ -5,8 +5,14 @@
  const config = JSON.parse(node.textContent);
  const locales = Object.keys(config.locales);
  const selector = document.getElementById("language-selector");
+ const pageLocale = document.documentElement.lang;
+ const pageTitle = document.title;
+ const description = document.querySelector('meta[name="description"]');
+ const pageDescription = description.content;
+ const startInPageLocale = document.body.hasAttribute("data-prefer-page-language");
+ const legacyStore = document.querySelector("[data-legacy-store]");
  const storageKey = "mailerdenight-support-language";
- let active = config.defaultLocale || "ja";
+ const defaultLocale = config.defaultLocale || "ja";
  function localeFrom(value) {
   if (typeof value !== "string") return null;
   const lower = value.replaceAll("_", "-").toLowerCase();
@@ -24,23 +30,24 @@
  }
  function chooseLocale() {
   const query = localeFrom(new URLSearchParams(location.search).get("lang"));
+  if (query || startInPageLocale) return query || pageLocale;
   const languages = navigator.languages || [navigator.language];
-  return query || storedLocale() || languages.map(localeFrom).find(Boolean) || active;
+  return storedLocale() || languages.map(localeFrom).find(Boolean) || defaultLocale;
  }
  function render(code) {
   const text = config.locales[code];
   if (!text) return;
-  active = code;
   document.documentElement.lang = code;
   const isPrivacy = config.pageType === "privacy";
-  const isHome = config.pageType === "home";
-  document.title = isHome ? text.appName : (isPrivacy ? text.privacyTitle : text.supportTitle) + " | " + text.appName;
-  document.querySelector('meta[name="description"]').content = text.appName + " — " + (isHome ? text.homeIntro : isPrivacy ? text.privacyIntro : text.supportIntro);
+  const usePageMetadata = code === pageLocale || config.pageType === "home";
+  document.title = usePageMetadata ? pageTitle : (isPrivacy ? text.privacyTitle : text.supportTitle) + " | " + text.appName;
+  description.content = usePageMetadata ? pageDescription : text.appName + " — " + (isPrivacy ? text.privacyIntro : text.supportIntro);
   document.querySelectorAll("[data-support-text]").forEach(element => {
    const value = text[element.dataset.supportText];
    if (typeof value === "string") element.textContent = value;
   });
   document.querySelectorAll("[data-page-locale]").forEach(element => { element.hidden = element.dataset.pageLocale !== code; });
+  if (legacyStore) legacyStore.hidden = code === pageLocale;
   const inquiryNote = document.querySelector("[data-inquiry-note]");
   if (inquiryNote) inquiryNote.textContent = code === "ja" ? "相談に不要な氏名、金額、個人情報は記載しないでください。" : ({en:"Please omit names, amounts, and personal information that are unnecessary for your inquiry.",es:"No incluyas nombres, importes ni datos personales que no sean necesarios para tu consulta.",ko:"문의에 필요하지 않은 이름, 금액, 개인정보는 적지 마세요.","zh-Hans":"请勿提供与咨询无关的姓名、金额或个人信息。","zh-Hant":"請勿提供與諮詢無關的姓名、金額或個人資訊。"})[code];
   const privacyContact = document.querySelector("[data-privacy-contact]");
