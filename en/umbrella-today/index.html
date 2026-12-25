@@ -39,6 +39,76 @@
   }
 }
   </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "App catalog",
+      "item": "https://mailerdenight.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Umbrella Today: Rain Check",
+      "item": "https://mailerdenight.github.io/en/umbrella-today/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I use it without sharing my location?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Search for a city and choose it manually. Location access is optional."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I check if I miss a reminder?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Check app notifications in device settings and confirm your scheduled time and internet connection. Use the in-app test option to help troubleshoot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get the latest forecast offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fresh forecasts and notifications need an internet connection. Check the forecast before you leave a connected area."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Pro a subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a one-time purchase. Restore an earlier purchase from Settings to use the unlocked styles again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on iPad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The listing supports devices on iOS 17 or iPadOS 17 and later."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="promo-page" data-app="umbrella-today">
   <a class="promo-skip" href="#main">Skip to content</a>
@@ -51,7 +121,11 @@
     </div>
   </nav>
   <main id="main" class="promo-shell">
-    <header class="promo-hero">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/" lang="ja">App catalog</a></li><li aria-current="page">Umbrella Today: Rain Check</li></ol>
+    </nav>
+
+    <header class="promo-hero" data-copy>
       <div>
         <img class="promo-icon" src="/assets/app-icons/umbrella-today.jpg" width="100" height="100" alt="">
         <h1>Umbrella Today: Rain Check</h1>
@@ -64,26 +138,26 @@
         <div class="promo-shots">
           <figure>
             <a class="promo-shot" href="/assets/app-screens/umbrella-today/en-1.webp" aria-label="Umbrella advice and hourly forecast (View larger)">
-              <img src="/assets/app-screens/umbrella-today/en-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="Umbrella advice and hourly forecast">
+              <img src="/assets/app-screens/umbrella-today/en-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="Japanese app screen showing a dog illustration, umbrella guidance and a row of hourly forecasts.">
             </a>
             <figcaption>Umbrella advice and hourly forecast</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/umbrella-today/en-2.webp" aria-label="Notification and return-time settings (View larger)">
-              <img src="/assets/app-screens/umbrella-today/en-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Notification and return-time settings">
+              <img src="/assets/app-screens/umbrella-today/en-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Japanese weather preferences showing reminder and return-time controls.">
             </a>
             <figcaption>Notification and return-time settings</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/umbrella-today/en-3.webp" aria-label="Today’s forecast on iPad (View larger)">
-              <img src="/assets/app-screens/umbrella-today/en-3.webp" width="720" height="960" loading="lazy" decoding="async" alt="Today’s forecast on iPad">
+              <img src="/assets/app-screens/umbrella-today/en-3.webp" width="720" height="960" loading="lazy" decoding="async" alt="iPad layout with the weather, umbrella guidance and dog illustration on one screen.">
             </a>
             <figcaption>Today’s forecast on iPad</figcaption>
           </figure>
         </div>
       </section>
     </header>
-    <div class="promo-content">
+    <div class="promo-content" data-copy>
       <section aria-labelledby="features">
         <h2 id="features">Features</h2>
         <div class="promo-features">
@@ -94,6 +168,44 @@
       </section>
       <section class="promo-note"><h2>Forecasts and notifications</h2><p>Search for a city or use your location. Alerts require permission and an internet connection. The weather and how it feels can differ from the forecast.</p></section>
 
+      <div class="editorial-content" data-copy>
+        <p class="editorial-intro">A clear morning can still lead to a wet trip home. Set a return time to see the rain, snow and feels-like temperature forecast for the part of the day you will be outside. Then check the umbrella and outfit guidance before you head out. Use the hourly view when you want more detail than a single daily forecast.</p>
+        <section aria-labelledby="recommended">
+          <h2 id="recommended">Who it’s for</h2>
+          <ul>
+            <li>Commuters who want to know if rain is expected on the way home.</li>
+            <li>People planning errands or a dog walk around the hourly forecast.</li>
+            <li>Anyone who prefers a reminder only when rain or snow is expected.</li>
+            <li>Users who like seeing a different dog illustration alongside their weather advice.</li>
+          </ul>
+        </section>
+        <section aria-labelledby="how-to">
+          <h2 id="how-to">How to use it</h2>
+          <ol>
+            <li><strong>Select a forecast location</strong><p>Search by city or choose to share your location. Pick a place that matches the trip you are planning.</p></li>
+            <li><strong>Set a reminder and return time</strong><p>The reminder is when the app should notify you. The return time sets how far ahead it looks. For example, set 7 a.m. for the alert and 6 p.m. for the end of the forecast you want it to use.</p></li>
+            <li><strong>Check the hourly changes</strong><p>Open the forecast before leaving. Look for rain or snow around the times you will be outside. If you change settings for notifications, open the app while connected so they can sync.</p></li>
+          </ol>
+        </section>
+        <section aria-labelledby="pricing">
+          <h2 id="pricing">Free and paid features</h2>
+          <table class="app-pricing">
+            <thead><tr><th scope="col">Plan</th><th scope="col">Features</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">What’s free</th><td>Check hourly weather, umbrella and outfit advice, scheduled reminders and the dog care activities.</td><td>Free download</td></tr>
+              <tr><th scope="row">What the upgrade adds</th><td>A one-time Pro purchase unlocks all illustration styles. Some style changes require the upgrade.</td><td>$1.00 (U.S.)</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="app-faq" aria-labelledby="app-faq">
+          <h2 id="app-faq">Frequently asked questions</h2>
+          <details><summary>Can I use it without sharing my location?</summary><p>Yes. Search for a city and choose it manually. Location access is optional.</p></details>
+          <details><summary>What should I check if I miss a reminder?</summary><p>Check app notifications in device settings and confirm your scheduled time and internet connection. Use the in-app test option to help troubleshoot.</p></details>
+          <details><summary>Can I get the latest forecast offline?</summary><p>Fresh forecasts and notifications need an internet connection. Check the forecast before you leave a connected area.</p></details>
+          <details><summary>Is Pro a subscription?</summary><p>It is a one-time purchase. Restore an earlier purchase from Settings to use the unlocked styles again.</p></details>
+          <details><summary>Does it work on iPad?</summary><p>Yes. The listing supports devices on iOS 17 or iPadOS 17 and later.</p></details>
+        </section>
+      </div>
     </div>
 
     <footer class="promo-info">
@@ -101,13 +213,18 @@
       <a href="/umbrella-today/privacy/" hreflang="ja">Privacy policy (Japanese)</a>
     </footer>
     <section class="app-recommendations" aria-labelledby="related-apps">
-  <h2 id="related-apps">Related apps</h2>
-  <ul>
-    <li><a href="/en/gym-walk-log/" hreflang="en"><span lang="en">Treadmill Walk &amp; Run Log</span></a></li>
-    <li><a href="/en/bird-deterrent-sounds/" hreflang="en"><span lang="en">Crow &amp; Rodent Sounds</span></a></li>
-    <li><a href="/gift-notebook/en/" hreflang="en"><span lang="en">Gift Notebook</span></a></li>
-  </ul>
-</section>
+      <h2 id="related-apps">Related apps</h2>
+      <ul>
+        <li><a href="/en/gym-walk-log/"><span>Treadmill Walk &amp; Run Log</span></a></li>
+        <li><a href="/en/bird-deterrent-sounds/"><span>Crow &amp; Rodent Sounds</span></a></li>
+        <li><a href="/gift-notebook/en/"><span>Gift Notebook</span></a></li>
+      </ul>
+    </section>
+    <aside class="editorial-cta">
+      <div class="editorial-actions">
+        <a class="editorial-button" href="https://apps.apple.com/us/app/id6839610454?ct=site-umbrella-today&amp;pt=128861979">View on the App Store</a>
+      </div>
+    </aside>
   </main>
 </body>
 </html>

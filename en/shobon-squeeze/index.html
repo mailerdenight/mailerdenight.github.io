@@ -39,6 +39,76 @@
   }
 }
   </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "App catalog",
+      "item": "https://mailerdenight.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "3D Squeeze",
+      "item": "https://mailerdenight.github.io/en/shobon-squeeze/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I play with the sound turned off?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Use the volume control in settings to lower or mute the sound effects."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does photo mode make a 3D model?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Photo mode distorts a two-dimensional picture. Choose a photo from your library or take a new one with the camera."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What kinds of imagery are included?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The app includes unsettling depictions inspired by eyeballs, blood and human anatomy. Its App Store age rating is 12+."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the one-time purchase remove?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It removes ads in photo mode. You can already use the eleven built-in 3D objects for free."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which devices can run it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The App Store lists iOS 17 or later on iPhone and iPadOS 17 or later on iPad."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="promo-page" data-app="shobon-squeeze">
   <a class="promo-skip" href="#main">Skip to content</a>
@@ -51,7 +121,11 @@
     </div>
   </nav>
   <main id="main" class="promo-shell">
-    <header class="promo-hero">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/" lang="ja">App catalog</a></li><li aria-current="page">3D Squeeze</li></ol>
+    </nav>
+
+    <header class="promo-hero" data-copy>
       <div>
         <img class="promo-icon" src="/assets/app-icons/shobon-squeeze.jpg" width="100" height="100" alt="">
         <h1>3D Squeeze</h1>
@@ -64,26 +138,26 @@
         <div class="promo-shots">
           <figure>
             <a class="promo-shot" href="/assets/app-screens/shobon-squeeze/en-1.webp" aria-label="Watch the eyeballs multiply (View larger)">
-              <img src="/assets/app-screens/shobon-squeeze/en-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="Watch the eyeballs multiply">
+              <img src="/assets/app-screens/shobon-squeeze/en-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="Several 3D eyeballs arranged on the app’s dark screen, ready to squish and stretch.">
             </a>
             <figcaption>Watch the eyeballs multiply</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/shobon-squeeze/en-2.webp" aria-label="Stretch a face out of shape (View larger)">
-              <img src="/assets/app-screens/shobon-squeeze/en-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Stretch a face out of shape">
+              <img src="/assets/app-screens/shobon-squeeze/en-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Twisted 3D face showing how a model can be pulled out of shape.">
             </a>
             <figcaption>Stretch a face out of shape</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/shobon-squeeze/en-4.webp" aria-label="Look into the girl’s eyes (View larger)">
-              <img src="/assets/app-screens/shobon-squeeze/en-4.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Look into the girl’s eyes">
+              <img src="/assets/app-screens/shobon-squeeze/en-4.webp" width="515" height="1120" loading="lazy" decoding="async" alt="A girl’s 3D face rotated to one side so the player can inspect her eyes.">
             </a>
             <figcaption>Look into the girl’s eyes</figcaption>
           </figure>
         </div>
       </section>
     </header>
-    <div class="promo-content">
+    <div class="promo-content" data-copy>
       <section aria-labelledby="features">
         <h2 id="features">Features</h2>
         <div class="promo-features">
@@ -95,7 +169,7 @@
       <section class="promo-note"><h2>Content</h2><p>Includes unsettling imagery inspired by blood and human anatomy. The App Store age rating is 12+.</p></section>
 <section class="promo-story">
       <figure>
-        <img src="/shobon-squeeze/group-photo.jpg" loading="lazy" decoding="async" width="1536" height="1024" alt="A girl looks at the camera. A smiling man watches her. Beside their Pomeranian lies a blue, knobbly ball. A soap bubble floats above them.">
+        <img src="/shobon-squeeze/group-photo.jpg" loading="lazy" decoding="async" width="1250" height="833" alt="A girl looks at the camera. A smiling man watches her. Beside their Pomeranian lies a blue, knobbly ball. A soap bubble floats above them.">
         <figcaption>A scene from this fictional story, recreated with generative AI.</figcaption>
       </figure>
       <div>
@@ -109,6 +183,44 @@
       <p>In 3D Squeeze, drag the background to turn the girl’s face. Look closely at her eyes. Then choose the droplet and see who’s looking back.</p>
       </div>
     </section>
+      <div class="editorial-content" data-copy>
+        <p class="editorial-intro">This fidget toy leans into unsettling visuals. Stretch a loose-looking eyeball, press a face out of shape, and see how it comes back. The same object behaves differently when you swap materials. You can focus on the visual motion with the volume down or hear the ASMR-style effects as you change the shape.</p>
+        <section aria-labelledby="recommended">
+          <h2 id="recommended">Who it’s for</h2>
+          <ul>
+            <li>People who enjoy creepy objects, strange textures and a squishy spring-back effect.</li>
+            <li>Fidget fans who want to compare the same object across several materials.</li>
+            <li>Anyone curious about a photo mode that uses touch to distort a flat image.</li>
+            <li>Players who want to choose how much sound to hear while they explore the objects.</li>
+          </ul>
+        </section>
+        <section aria-labelledby="how-to">
+          <h2 id="how-to">How to use it</h2>
+          <ol>
+            <li><strong>Pick an object and a material</strong><p>Open the selector and choose a built-in 3D object. Try a small press first, then stretch farther to see how the material responds.</p></li>
+            <li><strong>Change the shape and angle</strong><p>Press, pinch or pull the model. Drag the background to rotate it and look from another side. You can keep a shape and deform it further.</p></li>
+            <li><strong>Try the sound settings or photo mode</strong><p>Adjust the effect volume in settings. In photo mode, choose an image or take a picture, then push and stretch the flat image on the screen.</p></li>
+          </ol>
+        </section>
+        <section aria-labelledby="pricing">
+          <h2 id="pricing">Free and paid features</h2>
+          <table class="app-pricing">
+            <thead><tr><th scope="col">Plan</th><th scope="col">Features</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">What’s free</th><td>Play with all eleven 3D objects without ads during play. The first photo in photo mode is free. Each extra photo is available after watching an ad.</td><td>Free download</td></tr>
+              <tr><th scope="row">What the upgrade adds</th><td>A one-time purchase removes photo-mode ads for later photo selections and camera captures.</td><td>$0.99 (U.S.)</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="app-faq" aria-labelledby="app-faq">
+          <h2 id="app-faq">Frequently asked questions</h2>
+          <details><summary>Can I play with the sound turned off?</summary><p>Yes. Use the volume control in settings to lower or mute the sound effects.</p></details>
+          <details><summary>Does photo mode make a 3D model?</summary><p>Photo mode distorts a two-dimensional picture. Choose a photo from your library or take a new one with the camera.</p></details>
+          <details><summary>What kinds of imagery are included?</summary><p>The app includes unsettling depictions inspired by eyeballs, blood and human anatomy. Its App Store age rating is 12+.</p></details>
+          <details><summary>What does the one-time purchase remove?</summary><p>It removes ads in photo mode. You can already use the eleven built-in 3D objects for free.</p></details>
+          <details><summary>Which devices can run it?</summary><p>The App Store lists iOS 17 or later on iPhone and iPadOS 17 or later on iPad.</p></details>
+        </section>
+      </div>
     </div>
 
     <footer class="promo-info">
@@ -116,13 +228,19 @@
       <a href="/shobon-squeeze/privacy/">Privacy policy</a>
     </footer>
     <section class="app-recommendations" aria-labelledby="related-apps">
-  <h2 id="related-apps">Related apps</h2>
-  <ul>
-    <li><a href="/en/pocket-brick-26/" hreflang="en"><span lang="en">50 Mini Games</span></a></li>
-    <li><a href="/retrodrive/" hreflang="ja"><span lang="ja">レトロドライブ</span><small>(Japanese)</small></a></li>
-    <li><a href="/animal-pop/" hreflang="ja"><span lang="ja">どうぶつポン！</span><small>(Japanese)</small></a></li>
-  </ul>
-</section>
+      <h2 id="related-apps">Related apps</h2>
+      <ul>
+        <li><a href="/en/pocket-brick-26/"><span>50 Mini Games</span></a></li>
+        <li><a href="/en/retrodrive/"><span>RetroDrive: Turbo Time Trial</span></a></li>
+        <li><a href="/en/animal-pop/"><span>Animal Pop!</span></a></li>
+      </ul>
+    </section>
+    <aside class="editorial-cta">
+      <div class="editorial-actions">
+        <a class="editorial-button" href="https://apps.apple.com/us/app/id6846675646?ct=site-shobon-squeeze&amp;pt=128861979">View on the App Store</a>
+        <a href="/en/guide/creepy-fidgets/">Read the related guide</a>
+      </div>
+    </aside>
   </main>
 </body>
 </html>

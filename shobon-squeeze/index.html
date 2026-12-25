@@ -39,6 +39,76 @@
   }
 }
   </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "アプリ一覧",
+      "item": "https://mailerdenight.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "3Dスクイーズ",
+      "item": "https://mailerdenight.github.io/shobon-squeeze/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "効果音を消して遊べますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "設定で効果音の音量を調整でき、消音でも遊べます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "写真も立体になりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "写真モードは2Dです。アルバムの画像や撮影した写真を、画面の中で押したり伸ばしたりできます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "不気味な表現は含まれますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "目玉、血液、人体を思わせる表現を含みます。App Storeの年齢区分は12+です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "買い切りで何が変わりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "写真選択や撮影を続けるときの広告を省けます。立体11種類は無料で使えます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "対応するOSは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iOS 17以降のiPhone、iPadOS 17以降のiPadに対応しています。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="promo-page" data-app="shobon-squeeze">
   <a class="promo-skip" href="#main">本文へ移動</a>
@@ -51,7 +121,11 @@
     </div>
   </nav>
   <main id="main" class="promo-shell">
-    <header class="promo-hero" id="ja">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <ol><li><a href="/">アプリ一覧</a></li><li aria-current="page">3Dスクイーズ</li></ol>
+    </nav>
+
+    <header class="promo-hero" data-copy id="ja">
       <div>
         <img class="promo-icon" src="/assets/app-icons/shobon-squeeze.jpg" width="100" height="100" alt="">
         <h1>3Dスクイーズ</h1>
@@ -64,26 +138,26 @@
         <div class="promo-shots">
           <figure>
             <a class="promo-shot" href="/assets/app-screens/shobon-squeeze/ja-1.webp" aria-label="増えていく目玉 (拡大)">
-              <img src="/assets/app-screens/shobon-squeeze/ja-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="増えていく目玉">
+              <img src="/assets/app-screens/shobon-squeeze/ja-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="黒い画面に複数の目玉が並び、指で押したり伸ばしたりする立体スクイーズ。">
             </a>
             <figcaption>増えていく目玉</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/shobon-squeeze/ja-2.webp" aria-label="ぐにゃりと歪む顔 (拡大)">
-              <img src="/assets/app-screens/shobon-squeeze/ja-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="ぐにゃりと歪む顔">
+              <img src="/assets/app-screens/shobon-squeeze/ja-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="人物の顔を引っ張って輪郭を歪ませた、暗い画面の3Dスクイーズ。">
             </a>
             <figcaption>ぐにゃりと歪む顔</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/shobon-squeeze/ja-4.webp" aria-label="少女の瞳の奥をのぞく (拡大)">
-              <img src="/assets/app-screens/shobon-squeeze/ja-4.webp" width="515" height="1120" loading="lazy" decoding="async" alt="少女の瞳の奥をのぞく">
+              <img src="/assets/app-screens/shobon-squeeze/ja-4.webp" width="515" height="1120" loading="lazy" decoding="async" alt="少女の立体モデルの顔を横向きに回し、瞳をのぞける画面。">
             </a>
             <figcaption>少女の瞳の奥をのぞく</figcaption>
           </figure>
         </div>
       </section>
     </header>
-    <div class="promo-content">
+    <div class="promo-content" data-copy>
       <section aria-labelledby="features">
         <h2 id="features">主な機能</h2>
         <div class="promo-features">
@@ -95,7 +169,7 @@
       <section class="promo-note"><h2>表現について</h2><p>目玉や血液など、不気味に感じられる描写があります。App Storeの年齢区分は12+です。</p></section>
 <section class="promo-story">
       <figure>
-        <img src="/shobon-squeeze/group-photo.jpg" loading="lazy" decoding="async" width="1536" height="1024" alt="カメラを見つめる少女と、笑いながら少女を見つめるおじさん。ポメラニアンの足元に突起のある青いボールがあり、頭上にはシャボン玉が浮かんでいる。">
+        <img src="/shobon-squeeze/group-photo.jpg" loading="lazy" decoding="async" width="1250" height="833" alt="カメラを見つめる少女と、笑いながら少女を見つめるおじさん。ポメラニアンの足元に突起のある青いボールがあり、頭上にはシャボン玉が浮かんでいる。">
         <figcaption>架空の物語の一場面を、生成AIで再現しました。</figcaption>
       </figure>
       <div>
@@ -108,6 +182,44 @@
       <p>「3Dスクイーズ」で少女を選んだら、背景を指でなぞって、少しだけ顔の向きを変えてみてください。瞳の奥に、誰かの顔が見えます。では、水滴の中には？</p>
       </div>
     </section>
+      <div class="editorial-content" data-copy>
+        <p class="editorial-intro">目玉を伸ばしたり、顔をひねって戻したりできる、気持ち悪さを楽しむフィジェットです。同じモデルでも、素材を変えると揺れ方や元の形に戻るテンポが変わります。効果音は設定で音量を調整できます。</p>
+        <section aria-labelledby="recommended">
+          <h2 id="recommended">こんな人におすすめ</h2>
+          <ul>
+            <li>不気味な目玉や顔が変形する様子を、ゲームの進行に縛られず触ってみたい</li>
+            <li>同じ立体を柔らかい素材とゆっくり戻る素材で押し比べたい</li>
+            <li>怖さのある表現と、指を離したときの戻り方に惹かれる人</li>
+            <li>撮った写真を2Dで引っ張って変形する遊びを一度試したい</li>
+          </ul>
+        </section>
+        <section aria-labelledby="how-to">
+          <h2 id="how-to">使い方</h2>
+          <ol>
+            <li><strong>立体と素材を選ぶ</strong><p>「えらぶ」から立体を決め、素材を選びます。初めてなら一つの目玉で、短く押す動きと長く伸ばす動きを比べてみてください。</p></li>
+            <li><strong>押して、離して、回してみる</strong><p>画面で押す、つまむ、伸ばす操作を試します。背景を指でなぞると立体を回せます。形を固定して変形を重ねる楽しみ方もあります。</p></li>
+            <li><strong>音や写真モードを試す</strong><p>設定から効果音の音量を変えられます。写真モードでは画像を選ぶか撮影し、画面上の写真を2Dで押したり伸ばしたりします。</p></li>
+          </ol>
+        </section>
+        <section aria-labelledby="pricing">
+          <h2 id="pricing">無料でできること・課金でできること</h2>
+          <table class="app-pricing">
+            <thead><tr><th scope="col">プラン</th><th scope="col">利用できる機能</th><th scope="col">価格</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">無料でできること</th><td>目玉や顔など11種類の立体は、プレイ途中の広告なしで触れます。写真モードの最初の1枚も無料です。</td><td>無料</td></tr>
+              <tr><th scope="row">課金でできること</th><td>追加の写真を使うときの広告を、買い切りで非表示にできます。無料のまま続ける場合は、追加1枚ごとに広告を1回見ます。</td><td>App Storeで確認</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="app-faq" aria-labelledby="app-faq">
+          <h2 id="app-faq">よくある質問</h2>
+          <details><summary>効果音を消して遊べますか？</summary><p>設定で効果音の音量を調整でき、消音でも遊べます。</p></details>
+          <details><summary>写真も立体になりますか？</summary><p>写真モードは2Dです。アルバムの画像や撮影した写真を、画面の中で押したり伸ばしたりできます。</p></details>
+          <details><summary>不気味な表現は含まれますか？</summary><p>目玉、血液、人体を思わせる表現を含みます。App Storeの年齢区分は12+です。</p></details>
+          <details><summary>買い切りで何が変わりますか？</summary><p>写真選択や撮影を続けるときの広告を省けます。立体11種類は無料で使えます。</p></details>
+          <details><summary>対応するOSは？</summary><p>iOS 17以降のiPhone、iPadOS 17以降のiPadに対応しています。</p></details>
+        </section>
+      </div>
     </div>
 
     <footer class="promo-info">
@@ -122,6 +234,12 @@
     <li><a href="/animal-pop/">どうぶつポン！</a></li>
   </ul>
 </section>
+    <aside class="editorial-cta">
+      <div class="editorial-actions">
+        <a class="editorial-button" href="https://apps.apple.com/jp/app/id6846675646?ct=site-shobon-squeeze&amp;pt=128861979">App Storeで見る</a>
+        <a href="/guide/creepy-fidgets/">活用ガイドを読む</a>
+      </div>
+    </aside>
   </main>
 </body>
 </html>

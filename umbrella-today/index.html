@@ -39,6 +39,76 @@
   }
 }
   </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "アプリ一覧",
+      "item": "https://mailerdenight.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "今日、傘いる？",
+      "item": "https://mailerdenight.github.io/umbrella-today/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "位置情報を許可しなくても使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "都市を検索して地域を選べます。端末の位置情報の利用は任意です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "通知が来ないとき、何を確認しますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通知の許可、アプリで設定した時刻、通信の状態を確認します。必要なら設定を同期し、アプリ内の「通知を試す」で確かめてください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "予報の取得はオフラインでもできますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "最新の予報取得と通知には通信が必要です。出発直前にアプリを開き、表示中の予報を確認できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Proは毎月の支払いですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "買い切りで絵柄を解放できます。購入済みの権利は設定から復元できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "iPhoneとiPadに対応していますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iOS 17以降とiPadOS 17以降に対応しています。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="promo-page" data-app="umbrella-today">
   <a class="promo-skip" href="#main">本文へ移動</a>
@@ -51,7 +121,11 @@
     </div>
   </nav>
   <main id="main" class="promo-shell">
-    <header class="promo-hero">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <ol><li><a href="/">アプリ一覧</a></li><li aria-current="page">今日、傘いる？</li></ol>
+    </nav>
+
+    <header class="promo-hero" data-copy>
       <div>
         <img class="promo-icon" src="/assets/app-icons/umbrella-today.jpg" width="100" height="100" alt="">
         <h1>今日、傘いる？</h1>
@@ -64,26 +138,26 @@
         <div class="promo-shots">
           <figure>
             <a class="promo-shot" href="/assets/app-screens/umbrella-today/ja-1.webp" aria-label="今日の傘と時間ごとの雨予報 (拡大)">
-              <img src="/assets/app-screens/umbrella-today/ja-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="今日の傘と時間ごとの雨予報">
+              <img src="/assets/app-screens/umbrella-today/ja-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="犬のイラストの下に傘の目安と、時刻ごとの雨予報を表示するホーム画面。">
             </a>
             <figcaption>今日の傘と時間ごとの雨予報</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/umbrella-today/ja-2.webp" aria-label="通知時刻と帰宅時刻の設定 (拡大)">
-              <img src="/assets/app-screens/umbrella-today/ja-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="通知時刻と帰宅時刻の設定">
+              <img src="/assets/app-screens/umbrella-today/ja-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="通知を受け取る時刻、帰宅時刻、通知の条件を選ぶ設定画面。">
             </a>
             <figcaption>通知時刻と帰宅時刻の設定</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/umbrella-today/ja-3.webp" aria-label="iPadで見る今日の天気 (拡大)">
-              <img src="/assets/app-screens/umbrella-today/ja-3.webp" width="720" height="960" loading="lazy" decoding="async" alt="iPadで見る今日の天気">
+              <img src="/assets/app-screens/umbrella-today/ja-3.webp" width="720" height="960" loading="lazy" decoding="async" alt="iPadの画面で、今日の予報と傘の目安、時間別の天気を並べて確認できる。">
             </a>
             <figcaption>iPadで見る今日の天気</figcaption>
           </figure>
         </div>
       </section>
     </header>
-    <div class="promo-content">
+    <div class="promo-content" data-copy>
       <section aria-labelledby="features">
         <h2 id="features">主な機能</h2>
         <div class="promo-features">
@@ -94,6 +168,44 @@
       </section>
       <section class="promo-note"><h2>予報と通知</h2><p>地域は都市検索でも選べます。通知の受信には許可と通信が必要です。予報や服装の目安は実際の天気や体感と異なる場合があります。</p></section>
 
+      <div class="editorial-content" data-copy>
+        <p class="editorial-intro">家を出るとき晴れていても、帰るころに雨が降りそうな日は傘に迷います。「今日、傘いる？」では、出発前から設定した帰宅時刻までを目安に、時間ごとの降水や体感温度を見られます。通勤や散歩など、予定に合わせて戻る時刻を決めておくと、一日の天気の中で自分に関係する時間に目を通しやすくなります。</p>
+        <section aria-labelledby="recommended">
+          <h2 id="recommended">こんな人におすすめ</h2>
+          <ul>
+            <li>朝は晴れていて、帰り道の雨や雪だけが気になる人</li>
+            <li>出発時に、傘と上着をひと目で判断する目安が欲しい人</li>
+            <li>雨や雪が見込まれる日だけ朝に知らせてほしい人</li>
+            <li>犬のイラストを眺めながら毎朝の予報を確認したい人</li>
+          </ul>
+        </section>
+        <section aria-labelledby="how-to">
+          <h2 id="how-to">使い方</h2>
+          <ol>
+            <li><strong>見る地域を決める</strong><p>都市名を検索するか、位置情報を許可して地域を選びます。自宅付近や日中よくいる都市など、実際に確認したい場所を指定してください。</p></li>
+            <li><strong>通知と帰宅の時刻を設定</strong><p>通知時刻はいつ知らせるか、帰宅時刻は何時までの予報を判断に使うかです。朝7時に通知、18時に帰宅なら、朝の時点で夕方までを見込みます。</p></li>
+            <li><strong>出かける前に時間別の予報を見る</strong><p>傘と服装の目安を見て、雨や雪の時間帯を確認します。通知を使う場合は端末側で許可し、時刻や地域を変更した後は通信できる状態でアプリを開きます。</p></li>
+          </ol>
+        </section>
+        <section aria-labelledby="pricing">
+          <h2 id="pricing">無料でできること・課金でできること</h2>
+          <table class="app-pricing">
+            <thead><tr><th scope="col">プラン</th><th scope="col">利用できる機能</th><th scope="col">価格</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">無料でできること</th><td>時間別の予報、傘と服装の目安、時刻指定の通知、犬のお世話などを利用できます。</td><td>無料</td></tr>
+              <tr><th scope="row">課金でできること</th><td>買い切りのProですべてのイラストの絵柄を使えるようになります。一部の絵柄変更には購入が必要です。</td><td>App Storeで確認</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="app-faq" aria-labelledby="app-faq">
+          <h2 id="app-faq">よくある質問</h2>
+          <details><summary>位置情報を許可しなくても使えますか？</summary><p>都市を検索して地域を選べます。端末の位置情報の利用は任意です。</p></details>
+          <details><summary>通知が来ないとき、何を確認しますか？</summary><p>通知の許可、アプリで設定した時刻、通信の状態を確認します。必要なら設定を同期し、アプリ内の「通知を試す」で確かめてください。</p></details>
+          <details><summary>予報の取得はオフラインでもできますか？</summary><p>最新の予報取得と通知には通信が必要です。出発直前にアプリを開き、表示中の予報を確認できます。</p></details>
+          <details><summary>Proは毎月の支払いですか？</summary><p>買い切りで絵柄を解放できます。購入済みの権利は設定から復元できます。</p></details>
+          <details><summary>iPhoneとiPadに対応していますか？</summary><p>iOS 17以降とiPadOS 17以降に対応しています。</p></details>
+        </section>
+      </div>
     </div>
 
     <footer class="promo-info">
@@ -108,6 +220,11 @@
     <li><a href="/gift-notebook/">おくりもの帳</a></li>
   </ul>
 </section>
+    <aside class="editorial-cta">
+      <div class="editorial-actions">
+        <a class="editorial-button" href="https://apps.apple.com/jp/app/id6839610454?ct=site-umbrella-today&amp;pt=128861979">App Storeで見る</a>
+      </div>
+    </aside>
   </main>
 </body>
 </html>

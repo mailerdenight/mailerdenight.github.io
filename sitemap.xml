@@ -2,164 +2,518 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mailerdenight.github.io/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/3d-squeeze-free/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/animal-pop/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/animal-pop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/animal-pop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/animal-pop/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/banhmi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/banhmi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/banhmi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/banhmi/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/bird-deterrent-sounds/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/bird-deterrent-sounds/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/bird-deterrent-sounds/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/bird-deterrent-sounds/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/biryani-log/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/biryani-log/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/biryani-log/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/biryani-log/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/doubutsu-sound/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/doubutsu-sound/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/doubutsu-sound/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/doubutsu-sound/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/driving-quiz/</loc>
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/animal-pop/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/animal-pop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/animal-pop/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/animal-pop/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/banhmi/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/banhmi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/banhmi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/banhmi/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/en/bird-deterrent-sounds/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/bird-deterrent-sounds/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/bird-deterrent-sounds/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/bird-deterrent-sounds/"/>
   </url>
   <url>
+    <loc>https://mailerdenight.github.io/en/biryani-log/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/biryani-log/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/biryani-log/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/biryani-log/"/>
+  </url>
+  <url>
     <loc>https://mailerdenight.github.io/en/doubutsu-sound/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/doubutsu-sound/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/doubutsu-sound/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/doubutsu-sound/"/>
   </url>
   <url>
+    <loc>https://mailerdenight.github.io/en/guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/guide/animal-sound-play/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/animal-sound-play/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/animal-sound-play/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/animal-sound-play/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/guide/creepy-fidgets/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/creepy-fidgets/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/creepy-fidgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/creepy-fidgets/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/guide/crow-garbage/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/crow-garbage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/crow-garbage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/crow-garbage/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/guide/malatang-ordering/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/malatang-ordering/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/malatang-ordering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/malatang-ordering/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/guide/treadmill-log/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/treadmill-log/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/treadmill-log/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/treadmill-log/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/guide/vehicle-sound-apps/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/vehicle-sound-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/vehicle-sound-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/vehicle-sound-apps/"/>
+  </url>
+  <url>
     <loc>https://mailerdenight.github.io/en/gym-walk-log/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gym-walk-log/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/gym-walk-log/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gym-walk-log/"/>
   </url>
   <url>
+    <loc>https://mailerdenight.github.io/en/kinyokulog/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/kinyokulog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/kinyokulog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/kinyokulog/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/malatang/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/malatang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/malatang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/malatang/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/norimono-sound/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/norimono-sound/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/norimono-sound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/norimono-sound/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/en/parent-child-repayment/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/parent-child-repayment/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/parent-child-repayment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/parent-child-repayment/"/>
+  </url>
+  <url>
     <loc>https://mailerdenight.github.io/en/pocket-brick-26/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/pocket-brick-26/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/pocket-brick-26/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/pocket-brick-26/"/>
   </url>
   <url>
+    <loc>https://mailerdenight.github.io/en/retrodrive/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/retrodrive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/retrodrive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/retrodrive/"/>
+  </url>
+  <url>
     <loc>https://mailerdenight.github.io/en/shobon-squeeze/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/shobon-squeeze/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/shobon-squeeze/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/shobon-squeeze/"/>
   </url>
   <url>
+    <loc>https://mailerdenight.github.io/en/sound-effects/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/sound-effects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/sound-effects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/sound-effects/"/>
+  </url>
+  <url>
     <loc>https://mailerdenight.github.io/en/umbrella-today/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/umbrella-today/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/umbrella-today/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/umbrella-today/"/>
   </url>
   <url>
+    <loc>https://mailerdenight.github.io/en/yakiniku-techo/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/yakiniku-techo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/yakiniku-techo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/yakiniku-techo/"/>
+  </url>
+  <url>
     <loc>https://mailerdenight.github.io/gift-notebook/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/de/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/en/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/es/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/fr/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/it/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/ko/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/pt-BR/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/zh-Hans/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gift-notebook/zh-Hant/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gift-notebook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/gift-notebook/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://mailerdenight.github.io/gift-notebook/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mailerdenight.github.io/gift-notebook/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://mailerdenight.github.io/gift-notebook/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://mailerdenight.github.io/gift-notebook/it/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mailerdenight.github.io/gift-notebook/ko/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mailerdenight.github.io/gift-notebook/pt-BR/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://mailerdenight.github.io/gift-notebook/zh-Hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://mailerdenight.github.io/gift-notebook/zh-Hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gift-notebook/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/guide/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/guide/animal-sound-play/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/animal-sound-play/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/animal-sound-play/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/animal-sound-play/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/guide/creepy-fidgets/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/creepy-fidgets/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/creepy-fidgets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/creepy-fidgets/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/guide/crow-garbage/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/crow-garbage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/crow-garbage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/crow-garbage/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/guide/malatang-ordering/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/malatang-ordering/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/malatang-ordering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/malatang-ordering/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/guide/treadmill-log/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/treadmill-log/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/treadmill-log/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/treadmill-log/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/guide/vehicle-sound-apps/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/guide/vehicle-sound-apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/guide/vehicle-sound-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/guide/vehicle-sound-apps/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/gym-walk-log/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/gym-walk-log/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/gym-walk-log/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/gym-walk-log/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/kaeru-sound/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/kinyokulog/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/kinyokulog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/kinyokulog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/kinyokulog/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/konkatsu-apolog/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/kotoba-window/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/kotori-sound/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/malatang/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/malatang/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/malatang/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/malatang/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/mushi-sound/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/norimono-sound/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/norimono-sound/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/norimono-sound/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/norimono-sound/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/parent-child-repayment/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/parent-child-repayment/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/parent-child-repayment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/parent-child-repayment/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/pocket-brick-26/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/pocket-brick-26/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/pocket-brick-26/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/pocket-brick-26/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/retrodrive/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/retrodrive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/retrodrive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/retrodrive/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/semi-sound/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/shobon-squeeze/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/shobon-squeeze/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/shobon-squeeze/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/shobon-squeeze/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/sound-effects/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/sound-effects/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/sound-effects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/sound-effects/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/umbrella-today/</loc>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/umbrella-today/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/umbrella-today/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/umbrella-today/"/>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/yakiniku-techo/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mailerdenight.github.io/yakiniku-techo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mailerdenight.github.io/en/yakiniku-techo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mailerdenight.github.io/yakiniku-techo/"/>
+  </url>
+  <url>
+    <loc>https://mailerdenight.github.io/yakiniku-techo/guide/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://mailerdenight.github.io/yomei-yosan/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
 </urlset>

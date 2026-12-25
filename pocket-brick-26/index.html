@@ -39,6 +39,76 @@
   }
 }
   </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "アプリ一覧",
+      "item": "https://mailerdenight.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ミニゲーム50",
+      "item": "https://mailerdenight.github.io/pocket-brick-26/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "通信できない場所でも遊べますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ダウンロード後はゲームをオフラインで遊べます。アプリの取得や購入確認には通信が必要です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "全50種類を最初から選べますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。レベル制ゲームは無料の範囲でレベル20まで進めます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "アカウントやクラウド同期はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "アプリ独自のアカウント登録は不要です。ハイスコア、到達レベル、設定は端末に保存されます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "月額プランをやめると記録は消えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "記録は保持されます。有効期限が切れたあとに再登録すると、対象レベルを続けられます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "対応OSは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iOS 17以降のiPhoneに対応しています。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="promo-page" data-app="pocket-brick-26">
   <a class="promo-skip" href="#main">本文へ移動</a>
@@ -51,7 +121,11 @@
     </div>
   </nav>
   <main id="main" class="promo-shell">
-    <header class="promo-hero">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <ol><li><a href="/">アプリ一覧</a></li><li aria-current="page">ミニゲーム50</li></ol>
+    </nav>
+
+    <header class="promo-hero" data-copy>
       <div>
         <img class="promo-icon" src="/assets/app-icons/pocket-brick-26.jpg" width="100" height="100" alt="">
         <h1>ミニゲーム50</h1>
@@ -64,26 +138,26 @@
         <div class="promo-shots">
           <figure>
             <a class="promo-shot" href="/assets/app-screens/pocket-brick-26/ja-1.webp" aria-label="落ち物ブロック (拡大)">
-              <img src="/assets/app-screens/pocket-brick-26/ja-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="落ち物ブロック">
+              <img src="/assets/app-screens/pocket-brick-26/ja-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="紫色の携帯機風画面。落下するブロックの下に方向キーとA/Bボタンがある。">
             </a>
             <figcaption>落ち物ブロック</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/pocket-brick-26/ja-2.webp" aria-label="レトロなアクション (拡大)">
-              <img src="/assets/app-screens/pocket-brick-26/ja-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="レトロなアクション">
+              <img src="/assets/app-screens/pocket-brick-26/ja-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="青い筐体のアクションゲーム画面。プレイ盤面と操作ボタンが分かれている。">
             </a>
             <figcaption>レトロなアクション</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/pocket-brick-26/ja-3.webp" aria-label="じっくり遊べるパズル (拡大)">
-              <img src="/assets/app-screens/pocket-brick-26/ja-3.webp" width="515" height="1120" loading="lazy" decoding="async" alt="じっくり遊べるパズル">
+              <img src="/assets/app-screens/pocket-brick-26/ja-3.webp" width="515" height="1120" loading="lazy" decoding="async" alt="緑の携帯機風画面。小さな盤面で遊べるパズルと操作ボタンを表示。">
             </a>
             <figcaption>じっくり遊べるパズル</figcaption>
           </figure>
         </div>
       </section>
     </header>
-    <div class="promo-content">
+    <div class="promo-content" data-copy>
       <section aria-labelledby="features">
         <h2 id="features">主な機能</h2>
         <div class="promo-features">
@@ -93,6 +167,44 @@
         </div>
       </section>
 
+      <div class="editorial-content" data-copy>
+        <p class="editorial-intro">始める前に長い準備がいらないゲーム集です。反射神経を使うレースで一回だけ遊んだり、静かな時間に神経衰弱やハノイの塔を選んだりできます。懐かしい携帯型ゲーム機の見た目を残しつつ、盤面のタッチと方向キーの両方に対応しているため、ゲームに合う操作を見つけやすくなっています。</p>
+        <section aria-labelledby="recommended">
+          <h2 id="recommended">こんな人におすすめ</h2>
+          <ul>
+            <li>移動や待ち時間に遊べる、オフラインのミニゲームを探している</li>
+            <li>落ち物ブロックやスネークなど懐かしいゲームを久しぶりに遊びたい</li>
+            <li>反射神経系の日と、ゆっくり考えるパズルの日を気分で選びたい</li>
+            <li>短いプレイを重ねて、自分のスコアや到達レベルを見返したい</li>
+          </ul>
+        </section>
+        <section aria-labelledby="how-to">
+          <h2 id="how-to">使い方</h2>
+          <ol>
+            <li><strong>気になるゲームを選ぶ</strong><p>ゲーム一覧を開き、たとえばブロック、レース、記憶、パズルから一つ選びます。初めてのゲームでは画面の「遊び方」を確認してください。</p></li>
+            <li><strong>自分に合う操作で始める</strong><p>盤面のタップや方向キー・A/Bボタンでプレイします。持ち方によって縦画面と横画面を使い分け、設定でサウンドや見た目も選べます。</p></li>
+            <li><strong>スコアや続きから楽しむ</strong><p>ハイスコアや到達レベルは端末に残ります。一つのゲームを練習して記録を伸ばしたり、短い休憩に別のゲームを試したりできます。</p></li>
+          </ol>
+        </section>
+        <section aria-labelledby="pricing">
+          <h2 id="pricing">無料でできること・課金でできること</h2>
+          <table class="app-pricing">
+            <thead><tr><th scope="col">プラン</th><th scope="col">利用できる機能</th><th scope="col">価格</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">無料でできること</th><td>50種類すべてから選べます。レベル制のゲームはレベル20まで無料です。無料プレイの区切りに広告が表示される場合があります。</td><td>無料</td></tr>
+              <tr><th scope="row">課金でできること</th><td>自動更新の月額プランで、レベル制ゲームの21〜30と広告非表示を利用できます。</td><td>月額¥50（日本）</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="app-faq" aria-labelledby="app-faq">
+          <h2 id="app-faq">よくある質問</h2>
+          <details><summary>通信できない場所でも遊べますか？</summary><p>ダウンロード後はゲームをオフラインで遊べます。アプリの取得や購入確認には通信が必要です。</p></details>
+          <details><summary>全50種類を最初から選べますか？</summary><p>はい。レベル制ゲームは無料の範囲でレベル20まで進めます。</p></details>
+          <details><summary>アカウントやクラウド同期はありますか？</summary><p>アプリ独自のアカウント登録は不要です。ハイスコア、到達レベル、設定は端末に保存されます。</p></details>
+          <details><summary>月額プランをやめると記録は消えますか？</summary><p>記録は保持されます。有効期限が切れたあとに再登録すると、対象レベルを続けられます。</p></details>
+          <details><summary>対応OSは？</summary><p>iOS 17以降のiPhoneに対応しています。</p></details>
+        </section>
+      </div>
     </div>
 
     <footer class="promo-info">
@@ -107,6 +219,11 @@
     <li><a href="/animal-pop/">どうぶつポン！</a></li>
   </ul>
 </section>
+    <aside class="editorial-cta">
+      <div class="editorial-actions">
+        <a class="editorial-button" href="https://apps.apple.com/jp/app/id6843707513?ct=site-pocket-brick-26&amp;pt=128861979">App Storeで見る</a>
+      </div>
+    </aside>
   </main>
 </body>
 </html>

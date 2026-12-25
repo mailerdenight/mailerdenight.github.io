@@ -18,6 +18,8 @@ img.icon{object-fit:cover;display:block}
   min-height: 44px;
   font-weight: 700;
 }
+.catalog-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem 1rem; }
+.catalog-actions > a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 
 .catalog-ranking {
   min-width: 0;

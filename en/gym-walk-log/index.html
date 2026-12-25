@@ -39,6 +39,76 @@
   }
 }
   </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "App catalog",
+      "item": "https://mailerdenight.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Treadmill Walk & Run Log",
+      "item": "https://mailerdenight.github.io/en/gym-walk-log/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need a photo for every entry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You can type the distance, duration and calories manually. Enter whichever values you can confirm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I correct the results of photo import?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Review the fields before saving. Reflections, unusual displays and cut-off units can affect what the app reads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I send workouts to Apple Health?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enable the integration in the app settings and grant the relevant permissions to save workouts there."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the app sync across devices?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pro includes iCloud sync. Check that iCloud is enabled on the devices you want to use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which iOS version does it support?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The App Store lists iOS 17 or later on iPhone."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="promo-page" data-app="gym-walk-log">
   <a class="promo-skip" href="#main">Skip to content</a>
@@ -51,7 +121,11 @@
     </div>
   </nav>
   <main id="main" class="promo-shell">
-    <header class="promo-hero">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol><li><a href="/" lang="ja">App catalog</a></li><li aria-current="page">Treadmill Walk &amp; Run Log</li></ol>
+    </nav>
+
+    <header class="promo-hero" data-copy>
       <div>
         <img class="promo-icon" src="/assets/app-icons/gym-walk-log.jpg" width="512" height="512" alt="">
         <h1>Treadmill Walk &amp; Run Log</h1>
@@ -64,26 +138,26 @@
         <div class="promo-shots">
           <figure>
             <a class="promo-shot" href="/assets/app-screens/gym-walk-log/en-1.webp" aria-label="Log distance, time and calories (View larger)">
-              <img src="/assets/app-screens/gym-walk-log/en-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="Log distance, time and calories">
+              <img src="/assets/app-screens/gym-walk-log/en-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="New record form with fields for photos, distance, workout duration and calories.">
             </a>
             <figcaption>Log distance, time and calories</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/gym-walk-log/en-2.webp" aria-label="Find workouts on the calendar (View larger)">
-              <img src="/assets/app-screens/gym-walk-log/en-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Find workouts on the calendar">
+              <img src="/assets/app-screens/gym-walk-log/en-2.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Calendar and monthly totals showing previously logged treadmill workouts.">
             </a>
             <figcaption>Find workouts on the calendar</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/gym-walk-log/en-3.webp" aria-label="Explore longer-term reports in Pro (View larger)">
-              <img src="/assets/app-screens/gym-walk-log/en-3.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Explore longer-term reports in Pro">
+              <img src="/assets/app-screens/gym-walk-log/en-3.webp" width="515" height="1120" loading="lazy" decoding="async" alt="Pro comparison screen listing the options for longer reports and exports.">
             </a>
             <figcaption>Explore longer-term reports in Pro</figcaption>
           </figure>
         </div>
       </section>
     </header>
-    <div class="promo-content">
+    <div class="promo-content" data-copy>
       <section aria-labelledby="features">
         <h2 id="features">Features</h2>
         <div class="promo-features">
@@ -94,6 +168,44 @@
         </div>
       </section>
 
+      <div class="editorial-content" data-copy>
+        <p class="editorial-intro">Recording a treadmill session is easiest while the console still shows the results. Take a picture when you have finished, check the numbers the app read, and save the session. Distance and duration are enough to start. Calories and notes can add context when you compare a session with an earlier one.</p>
+        <section aria-labelledby="recommended">
+          <h2 id="recommended">Who it’s for</h2>
+          <ul>
+            <li>Gym users who log both walking and running and want those sessions together.</li>
+            <li>People who prefer taking one console photo to copying several numbers by hand.</li>
+            <li>Walkers who want to see workouts on a calendar and compare weeks or months.</li>
+            <li>Users who want the option to send workouts to Apple Health or export their own records.</li>
+          </ul>
+        </section>
+        <section aria-labelledby="how-to">
+          <h2 id="how-to">How to use it</h2>
+          <ol>
+            <li><strong>Take a clear console photo</strong><p>Once the treadmill has stopped, frame the display so the values and their units are visible. Avoid bright reflections where possible.</p></li>
+            <li><strong>Review and save the session</strong><p>Photo import fills in the distance, duration and calories it can read. Check that a timer is showing the elapsed workout and that the distance uses the expected unit. Edit the fields or enter the workout by hand if needed.</p></li>
+            <li><strong>Look back over a week or month</strong><p>Find earlier sessions on the calendar. Compare the same metric across several entries and add a note when you changed machines or used a different program.</p></li>
+          </ol>
+        </section>
+        <section aria-labelledby="pricing">
+          <h2 id="pricing">Free and paid features</h2>
+          <table class="app-pricing">
+            <thead><tr><th scope="col">Plan</th><th scope="col">Features</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">What’s free</th><td>Record up to thirty workouts, import values from the console photo and review basic history.</td><td>Free download</td></tr>
+              <tr><th scope="row">What the upgrade adds</th><td>The one-time Pro upgrade unlocks workout thirty-one and beyond, longer comparisons, more photos, PDF and CSV export, iCloud sync and ad removal.</td><td>$1.99 (U.S.)</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="app-faq" aria-labelledby="app-faq">
+          <h2 id="app-faq">Frequently asked questions</h2>
+          <details><summary>Do I need a photo for every entry?</summary><p>No. You can type the distance, duration and calories manually. Enter whichever values you can confirm.</p></details>
+          <details><summary>Can I correct the results of photo import?</summary><p>Yes. Review the fields before saving. Reflections, unusual displays and cut-off units can affect what the app reads.</p></details>
+          <details><summary>Can I send workouts to Apple Health?</summary><p>Enable the integration in the app settings and grant the relevant permissions to save workouts there.</p></details>
+          <details><summary>Does the app sync across devices?</summary><p>Pro includes iCloud sync. Check that iCloud is enabled on the devices you want to use.</p></details>
+          <details><summary>Which iOS version does it support?</summary><p>The App Store lists iOS 17 or later on iPhone.</p></details>
+        </section>
+      </div>
     </div>
 
     <footer class="promo-info">
@@ -101,13 +213,19 @@
       <a href="/gym-walk-log/privacy/?lang=en">Privacy policy</a>
     </footer>
     <section class="app-recommendations" aria-labelledby="related-apps">
-  <h2 id="related-apps">Related apps</h2>
-  <ul>
-    <li><a href="/kinyokulog/" hreflang="ja"><span lang="ja">禁欲ログ</span><small>(Japanese)</small></a></li>
-    <li><a href="/parent-child-repayment/" hreflang="ja"><span lang="ja">親子の返済ノート</span><small>(Japanese)</small></a></li>
-    <li><a href="/gift-notebook/en/" hreflang="en"><span lang="en">Gift Notebook</span></a></li>
-  </ul>
-</section>
+      <h2 id="related-apps">Related apps</h2>
+      <ul>
+        <li><a href="/en/kinyokulog/"><span>Resist: Quit Habit Tracker</span></a></li>
+        <li><a href="/en/parent-child-repayment/"><span>Family Repayment Notes</span></a></li>
+        <li><a href="/gift-notebook/en/"><span>Gift Notebook</span></a></li>
+      </ul>
+    </section>
+    <aside class="editorial-cta">
+      <div class="editorial-actions">
+        <a class="editorial-button" href="https://apps.apple.com/us/app/id6776317612?ct=site-gym-walk-log&amp;pt=128861979">View on the App Store</a>
+        <a href="/en/guide/treadmill-log/">Read the related guide</a>
+      </div>
+    </aside>
   </main>
 </body>
 </html>

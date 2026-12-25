@@ -39,6 +39,76 @@
   }
 }
   </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "アプリ一覧",
+      "item": "https://mailerdenight.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "カラス・ネズミよけサウンド",
+      "item": "https://mailerdenight.github.io/bird-deterrent-sounds/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "鳴らせば必ずカラスやネズミが離れますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "種類や環境によって反応が変わります。フクロウの音でカラスが近づく場合もあります。生ごみや餌を片づけ、ネットなどと合わせて様子を確認してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "無料の再生回数はいつ戻りますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "端末の現地日付が変わると3回に戻ります。使い切った日はアプリ内の案内に従って、任意の広告視聴で回数を回復できます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "高周波もランダムに鳴りますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ランダム再生は保存されている9音源が対象です。17.5 kHzの高周波は一覧から個別に選びます。人に聞こえる場合もあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "再生した音はあとで確認できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "端末内に最大50件の再生履歴を保存でき、見た反応をメモできます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "対応するOSを教えてください。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iOS 17以降に対応しています。インストールできる端末はApp Storeの互換性欄で確認できます。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="promo-page" data-app="bird-deterrent-sounds">
   <a class="promo-skip" href="#main">本文へ移動</a>
@@ -51,7 +121,11 @@
     </div>
   </nav>
   <main id="main" class="promo-shell">
-    <header class="promo-hero">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <ol><li><a href="/">アプリ一覧</a></li><li aria-current="page">カラス・ネズミよけサウンド</li></ol>
+    </nav>
+
+    <header class="promo-hero" data-copy>
       <div>
         <img class="promo-icon" src="/assets/app-icons/bird-deterrent-sounds.jpg" width="512" height="512" alt="">
         <h1><span class="promo-name-part">カラス・ネズミよけ</span><wbr><span class="promo-name-part">サウンド</span></h1>
@@ -64,26 +138,26 @@
         <div class="promo-shots">
           <figure>
             <a class="promo-shot" href="/assets/app-screens/bird-deterrent-sounds/ja-1.webp" aria-label="鳴らす音を選ぶ (拡大)">
-              <img src="/assets/app-screens/bird-deterrent-sounds/ja-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="鳴らす音を選ぶ">
+              <img src="/assets/app-screens/bird-deterrent-sounds/ja-1.webp" width="515" height="1120" fetchpriority="high" decoding="async" alt="警戒音や猛禽類の音、高周波の選択ボタンと再生ボタンが並ぶ画面。">
             </a>
             <figcaption>鳴らす音を選ぶ</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/bird-deterrent-sounds/ja-5.webp" aria-label="再生履歴を振り返る (拡大)">
-              <img src="/assets/app-screens/bird-deterrent-sounds/ja-5.webp" width="515" height="1120" loading="lazy" decoding="async" alt="再生履歴を振り返る">
+              <img src="/assets/app-screens/bird-deterrent-sounds/ja-5.webp" width="515" height="1120" loading="lazy" decoding="async" alt="再生日時と使用した音を並べ、観察メモを追加できる履歴画面。">
             </a>
             <figcaption>再生履歴を振り返る</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/bird-deterrent-sounds/ja-4.webp" aria-label="鳥とネズミの図鑑 (拡大)">
-              <img src="/assets/app-screens/bird-deterrent-sounds/ja-4.webp" width="515" height="1120" loading="lazy" decoding="async" alt="鳥とネズミの図鑑">
+              <img src="/assets/app-screens/bird-deterrent-sounds/ja-4.webp" width="515" height="1120" loading="lazy" decoding="async" alt="カラス・ハト・ネズミを写真や特徴から見分けるための図鑑画面。">
             </a>
             <figcaption>鳥とネズミの図鑑</figcaption>
           </figure>
         </div>
       </section>
     </header>
-    <div class="promo-content">
+    <div class="promo-content" data-copy>
       <section aria-labelledby="features">
         <h2 id="features">主な機能</h2>
         <div class="promo-features">
@@ -95,6 +169,44 @@
       </section>
       <section class="promo-note"><h2>音を試すときの注意</h2><p>反応は生き物の種類や周囲の状況で変わり、フクロウの音でカラスが近づく場合もあります。高周波が聞こえる人もいるため、周囲の人や動物に配慮した音量でお試しください。</p></section>
 
+      <div class="editorial-content" data-copy>
+        <p class="editorial-intro">まず見直したいのは、袋から見える生ごみやネットのすき間です。音を試す場合は、環境を整えたうえで、出現した時刻や再生した音を記録しておくと次の判断に役立ちます。このアプリには警戒音などのほか、カラスやハト、ネズミの見分け方を調べられる図鑑があります。</p>
+        <section aria-labelledby="recommended">
+          <h2 id="recommended">こんな人におすすめ</h2>
+          <ul>
+            <li>ゴミ集積場所を片づけた後、カラスが来る時間や場所を記録したい</li>
+            <li>ベランダに来る鳥がカラスかハトか、姿の特徴を見比べたい</li>
+            <li>周囲に配慮しながら、短い時間だけ再生して反応を観察したい</li>
+            <li>音と観察メモを同じ場所にまとめ、次に試す条件を決めたい</li>
+          </ul>
+        </section>
+        <section aria-labelledby="how-to">
+          <h2 id="how-to">使い方</h2>
+          <ol>
+            <li><strong>場所を確認する</strong><p>袋をネットに収めたり、ベランダに餌になる物がないかを確認したりします。共用スペースや屋根では管理者に相談し、危険な場所に立ち入る必要はありません。</p></li>
+            <li><strong>音を1つ選び、短く試す</strong><p>9つの保存音源と高周波の一覧から選びます。はじめは周囲の人やペットに配慮し、音量を抑えて再生してください。</p></li>
+            <li><strong>反応をメモする</strong><p>再生履歴を開き、離れた、近づいた、変化がなかったといった観察を記録します。別の日の記録と見比べると、次に試す条件を整理できます。</p></li>
+          </ol>
+        </section>
+        <section aria-labelledby="pricing">
+          <h2 id="pricing">無料でできること・課金でできること</h2>
+          <table class="app-pricing">
+            <thead><tr><th scope="col">プラン</th><th scope="col">利用できる機能</th><th scope="col">価格</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">無料でできること</th><td>1回30秒の再生を1日3回。現地日付でリセットされ、使い切った後は任意の広告視聴で回数を回復できます。図鑑と端末内の履歴も利用できます。</td><td>無料</td></tr>
+              <tr><th scope="row">課金でできること</th><td>買い切りのProで連続再生、最大10種類の重ね再生、保存音源を切り替えるランダム再生が使えます。</td><td>App Storeで確認</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="app-faq" aria-labelledby="app-faq">
+          <h2 id="app-faq">よくある質問</h2>
+          <details><summary>鳴らせば必ずカラスやネズミが離れますか？</summary><p>種類や環境によって反応が変わります。フクロウの音でカラスが近づく場合もあります。生ごみや餌を片づけ、ネットなどと合わせて様子を確認してください。</p></details>
+          <details><summary>無料の再生回数はいつ戻りますか？</summary><p>端末の現地日付が変わると3回に戻ります。使い切った日はアプリ内の案内に従って、任意の広告視聴で回数を回復できます。</p></details>
+          <details><summary>高周波もランダムに鳴りますか？</summary><p>ランダム再生は保存されている9音源が対象です。17.5 kHzの高周波は一覧から個別に選びます。人に聞こえる場合もあります。</p></details>
+          <details><summary>再生した音はあとで確認できますか？</summary><p>端末内に最大50件の再生履歴を保存でき、見た反応をメモできます。</p></details>
+          <details><summary>対応するOSを教えてください。</summary><p>iOS 17以降に対応しています。インストールできる端末はApp Storeの互換性欄で確認できます。</p></details>
+        </section>
+      </div>
     </div>
 
     <footer class="promo-info">
@@ -109,6 +221,12 @@
     <li><a href="/sound-effects/">効果音アプリ：レトロボタン28</a></li>
   </ul>
 </section>
+    <aside class="editorial-cta">
+      <div class="editorial-actions">
+        <a class="editorial-button" href="https://apps.apple.com/jp/app/id6804459097?ct=site-bird-deterrent-sounds&amp;pt=128861979">App Storeで見る</a>
+        <a href="/guide/crow-garbage/">活用ガイドを読む</a>
+      </div>
+    </aside>
   </main>
 </body>
 </html>

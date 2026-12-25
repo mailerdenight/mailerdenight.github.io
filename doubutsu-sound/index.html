@@ -39,6 +39,76 @@
   }
 }
   </script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "アプリ一覧",
+      "item": "https://mailerdenight.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "どうぶつの鳴き声・動物サウンド",
+      "item": "https://mailerdenight.github.io/doubutsu-sound/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ひらがなが読めなくても遊べますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "動物の絵をタップして声を聞けます。慣れるまでは、保護者が動物名を読み上げながら遊ぶと選びやすくなります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "何歳くらいから楽しめますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "App Storeの年齢区分は4+です。名前や音に興味を持ち始める4〜6歳ごろを目安に、興味に合わせて短い遊びから試せます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "アカウントを作る必要はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "アプリ独自のアカウント登録は不要です。購入や復元はApple Accountを使います。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "鳴き声が聞こえないときは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "端末のメディア音量を確認してください。周囲に配慮しながら少しずつ音量を上げ、動物の絵をもう一度タップします。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "対応機種とiOSは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iOS 15以降のiPhoneとiPadOS 15以降のiPadで利用できます。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="promo-page" data-app="doubutsu-sound">
   <a class="promo-skip" href="#main">本文へ移動</a>
@@ -51,7 +121,11 @@
     </div>
   </nav>
   <main id="main" class="promo-shell">
-    <header class="promo-hero">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <ol><li><a href="/">アプリ一覧</a></li><li aria-current="page">どうぶつの鳴き声・動物サウンド</li></ol>
+    </nav>
+
+    <header class="promo-hero" data-copy>
       <div>
         <img class="promo-icon" src="/assets/app-icons/doubutsu-sound.jpg" width="512" height="512" alt="">
         <h1><span class="promo-name-part">どうぶつの鳴き声・</span><wbr><span class="promo-name-part">動物サウンド</span></h1>
@@ -64,26 +138,26 @@
         <div class="promo-shots">
           <figure>
             <a class="promo-shot" href="/assets/app-screens/doubutsu-sound/ja-1.webp" aria-label="12種類の動物から選ぶ (拡大)">
-              <img src="/assets/app-screens/doubutsu-sound/ja-1.webp" width="517" height="1120" fetchpriority="high" decoding="async" alt="12種類の動物から選ぶ">
+              <img src="/assets/app-screens/doubutsu-sound/ja-1.webp" width="517" height="1120" fetchpriority="high" decoding="async" alt="犬や猫など12匹の動物の絵が並び、タップした動物の鳴き声を再生できるホーム画面。">
             </a>
             <figcaption>12種類の動物から選ぶ</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/doubutsu-sound/ja-2.webp" aria-label="鳴き声を聞いて当てるクイズ (拡大)">
-              <img src="/assets/app-screens/doubutsu-sound/ja-2.webp" width="517" height="1120" loading="lazy" decoding="async" alt="鳴き声を聞いて当てるクイズ">
+              <img src="/assets/app-screens/doubutsu-sound/ja-2.webp" width="517" height="1120" loading="lazy" decoding="async" alt="三つの動物の絵から、聞こえた鳴き声に合うものを選ぶクイズ画面。">
             </a>
             <figcaption>鳴き声を聞いて当てるクイズ</figcaption>
           </figure>
           <figure>
             <a class="promo-shot" href="/assets/app-screens/doubutsu-sound/ja-3.webp" aria-label="iPadで鳴き声を聞く (拡大)">
-              <img src="/assets/app-screens/doubutsu-sound/ja-3.webp" width="720" height="960" loading="lazy" decoding="async" alt="iPadで鳴き声を聞く">
+              <img src="/assets/app-screens/doubutsu-sound/ja-3.webp" width="720" height="960" loading="lazy" decoding="async" alt="iPadに動物の絵と名前を一覧表示し、下にクイズを始めるボタンがある画面。">
             </a>
             <figcaption>iPadで鳴き声を聞く</figcaption>
           </figure>
         </div>
       </section>
     </header>
-    <div class="promo-content">
+    <div class="promo-content" data-copy>
       <section aria-labelledby="animals">
         <h2 id="animals">聞ける12種類の鳴き声</h2>
         <ul class="promo-animals" role="list">
@@ -110,6 +184,44 @@
         </div>
       </section>
 
+      <div class="editorial-content" data-copy>
+        <p class="editorial-intro">名前を言ってから鳴き声を聞く、鳴き声から絵を探す。順番を入れ替えるだけで、同じ動物でも違う遊びになります。はじめは犬と猫のような身近な組み合わせを選び、慣れてきたらライオンやぞうを加えてみてください。動物の絵と名前を一緒に見ながら遊べるので、正解を競う前に、聞こえた声を親子でまねする使い方にも向いています。</p>
+        <section aria-labelledby="recommended">
+          <h2 id="recommended">こんな人におすすめ</h2>
+          <ul>
+            <li>犬や猫を見つけると指をさすようになったお子さまと、声と名前を結びつけたい</li>
+            <li>動物の絵本や動物園の記憶を、鳴き声を聞きながら振り返りたい</li>
+            <li>文字を読む前にも、絵を見て自分で選べる遊びを探している</li>
+            <li>好きな動物が増えたので、親子で短い音当てクイズを楽しみたい</li>
+          </ul>
+        </section>
+        <section aria-labelledby="how-to">
+          <h2 id="how-to">使い方</h2>
+          <ol>
+            <li><strong>動物を1匹選ぶ</strong><p>最初は繰り返し聞きたい絵をタップします。声が終わったら「いぬだったね」と短く話し、もう一度タップするか別の絵を選ぶかをお子さまに任せます。</p></li>
+            <li><strong>声と絵を比べる</strong><p>猫とライオンなどを一匹ずつ鳴らし、長さや声の高さなど、子どもが気づいた違いを聞いてみます。正しい動物名がまだ言えなくても、指さしで参加できます。</p></li>
+            <li><strong>鳴き声クイズを試す</strong><p>クイズを開き、音を聞いて当てはまる絵を選びます。難しいときは二人で候補を読み上げたり、動物の一覧に戻ったりして遊べます。</p></li>
+          </ol>
+        </section>
+        <section aria-labelledby="pricing">
+          <h2 id="pricing">無料でできること・課金でできること</h2>
+          <table class="app-pricing">
+            <thead><tr><th scope="col">プラン</th><th scope="col">利用できる機能</th><th scope="col">価格</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">無料でできること</th><td>12種類の鳴き声を何度でも再生し、3問のおためしクイズを遊べます。</td><td>無料</td></tr>
+              <tr><th scope="row">課金でできること</th><td>一度の購入で5問のおとのクイズが使えるようになり、バナー広告が非表示になります。</td><td>¥100（日本）</td></tr>
+            </tbody>
+          </table>
+        </section>
+        <section class="app-faq" aria-labelledby="app-faq">
+          <h2 id="app-faq">よくある質問</h2>
+          <details><summary>ひらがなが読めなくても遊べますか？</summary><p>動物の絵をタップして声を聞けます。慣れるまでは、保護者が動物名を読み上げながら遊ぶと選びやすくなります。</p></details>
+          <details><summary>何歳くらいから楽しめますか？</summary><p>App Storeの年齢区分は4+です。名前や音に興味を持ち始める4〜6歳ごろを目安に、興味に合わせて短い遊びから試せます。</p></details>
+          <details><summary>アカウントを作る必要はありますか？</summary><p>アプリ独自のアカウント登録は不要です。購入や復元はApple Accountを使います。</p></details>
+          <details><summary>鳴き声が聞こえないときは？</summary><p>端末のメディア音量を確認してください。周囲に配慮しながら少しずつ音量を上げ、動物の絵をもう一度タップします。</p></details>
+          <details><summary>対応機種とiOSは？</summary><p>iOS 15以降のiPhoneとiPadOS 15以降のiPadで利用できます。</p></details>
+        </section>
+      </div>
     </div>
 
     <footer class="promo-info">
@@ -124,6 +236,12 @@
     <li><a href="/semi-sound/">せみサウンド</a></li>
   </ul>
 </section>
+    <aside class="editorial-cta">
+      <div class="editorial-actions">
+        <a class="editorial-button" href="https://apps.apple.com/jp/app/id6799204438?ct=site-doubutsu-sound&amp;pt=128861979">App Storeで見る</a>
+        <a href="/guide/animal-sound-play/">活用ガイドを読む</a>
+      </div>
+    </aside>
   </main>
 </body>
 </html>
