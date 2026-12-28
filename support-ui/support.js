@@ -11,7 +11,7 @@
  const pageDescription = description.content;
  const startInPageLocale = document.body.hasAttribute("data-prefer-page-language");
  const legacyStore = document.querySelector("[data-legacy-store]");
- const storageKey = "mailerdenight-support-language";
+ const storageKey = new URL("https://mailerdenight.github.io/").hostname.split(".")[0] + "-support-language";
  const defaultLocale = config.defaultLocale || "ja";
  function localeFrom(value) {
   if (typeof value !== "string") return null;

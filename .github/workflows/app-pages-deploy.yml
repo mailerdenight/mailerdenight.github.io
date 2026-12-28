@@ -1,0 +1,67 @@
+name: Publish app pages
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11,41 * * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: app-pages-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Check Pages configuration
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mode="$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq '.build_type')"
+          if [ "$mode" = workflow ]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Check out website source
+        if: steps.pages.outputs.ready == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/app-pages
+          ref: main
+          path: website
+          persist-credentials: false
+      - name: Compare the published revision
+        if: steps.pages.outputs.ready == 'true'
+        id: revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          desired="$(git -C website rev-parse HEAD)"
+          deployed="$(curl --fail --silent --show-error --max-time 20 'https://mailerdenight.github.io/app-pages-revision.txt' || true)"
+          printf '%s\n' "$desired" > website/app-pages-revision.txt
+          if [ "$desired" = "$deployed" ]; then
+            echo 'changed=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Prepare Pages artifact
+        if: steps.pages.outputs.ready == 'true' && steps.revision.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: website
+      - name: Publish Pages artifact
+        if: steps.pages.outputs.ready == 'true' && steps.revision.outputs.changed == 'true'
+        id: deploy
+        uses: actions/deploy-pages@v4
